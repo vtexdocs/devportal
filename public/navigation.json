@@ -20155,6 +20155,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "FastStore: Next.js and sharp security updates",
+                  "slug": "2026-11-30-faststore-nextjs-and-sharp-security-updates",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "VTEX OAuth provider: Standard access for AI agents and partner apps",
                   "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps",
                   "origin": "",
