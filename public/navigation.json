@@ -17635,6 +17635,13 @@
                   "children": []
                 },
                 {
+                  "name": "Next.js and sharp security updates for FastStore stores",
+                  "slug": "faststore/developer-tools-nextjs-and-sharp-vulnerabilities",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Updating the @fastore/cli package version",
                   "slug": "faststore/developer-tools-updating-the-cli-package-version",
                   "origin": "",
