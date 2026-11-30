@@ -17635,6 +17635,13 @@
                   "children": []
                 },
                 {
+                  "name": "Next.js and sharp security updates for FastStore stores",
+                  "slug": "faststore/developer-tools-nextjs-and-sharp-vulnerabilities",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Updating the @fastore/cli package version",
                   "slug": "faststore/developer-tools-updating-the-cli-package-version",
                   "origin": "",
@@ -20154,6 +20161,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "FastStore: Next.js and sharp security updates",
+                  "slug": "2026-11-30-faststore-nextjs-and-sharp-security-updates",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "VTEX OAuth provider: Standard access for AI agents and partner apps",
                   "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps",
