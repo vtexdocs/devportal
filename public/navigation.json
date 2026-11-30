@@ -20155,6 +20155,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "FastStore: Keep PLP prices and stock up to date with `revalidatePLP`",
+                  "slug": "2026-11-27-faststore-revalidate-plp",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "VTEX OAuth provider: Standard access for AI agents and partner apps",
                   "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps",
                   "origin": "",
