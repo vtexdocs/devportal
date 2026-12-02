@@ -2301,6 +2301,13 @@
                   "children": []
                 },
                 {
+                  "name": "Onboarding FastStore for B2B Buyer Portal",
+                  "slug": "onboarding-faststore-for-b2b-buyer-portal",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Managing B2B prospects",
                   "slug": "b2b-prospect-management",
                   "origin": "",
