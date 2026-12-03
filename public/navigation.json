@@ -2301,6 +2301,13 @@
                   "children": []
                 },
                 {
+                  "name": "Onboarding FastStore for B2B Buyer Portal",
+                  "slug": "onboarding-faststore-for-b2b-buyer-portal",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Managing B2B prospects",
                   "slug": "b2b-prospect-management",
                   "origin": "",
@@ -17635,6 +17642,13 @@
                   "children": []
                 },
                 {
+                  "name": "Next.js and sharp security updates for FastStore stores",
+                  "slug": "faststore/developer-tools-nextjs-and-sharp-vulnerabilities",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Updating the @fastore/cli package version",
                   "slug": "faststore/developer-tools-updating-the-cli-package-version",
                   "origin": "",
@@ -19921,6 +19935,13 @@
               "children": []
             },
             {
+              "name": "My store's login page is not displaying correctly",
+              "slug": "my-store-login-page-is-not-displaying-correctly",
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
               "name": "UTMs are not being applied to the cart at Checkout",
               "slug": "utms-are-not-being-applied-to-the-cart-at-checkout",
               "origin": "",
@@ -20169,6 +20190,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "FastStore: Next.js and sharp security updates",
+                  "slug": "2026-11-30-faststore-nextjs-and-sharp-security-updates",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "VTEX OAuth provider: Standard access for AI agents and partner apps",
                   "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps",
