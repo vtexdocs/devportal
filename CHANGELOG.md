@@ -2,6 +2,338 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.2.0](https://github.com/vtexdocs/devportal/compare/v2.1.3...v2.2.0) (2026-10-23)
+
+
+### Features
+
+* **navigation.json:** add faststore release notes for version 4.10.0 ([5bc76ab](https://github.com/vtexdocs/devportal/commit/5bc76abd189133bf78b98532302373eb273494e4))
+* **navigation.json:** add Master Data v2 personal data guide and release note ([27bf0fd](https://github.com/vtexdocs/devportal/commit/27bf0fd9a293d6c861eb6d66691064abc178caf7))
+* **navigation.json:** add User Rights API to navigation ([37296e1](https://github.com/vtexdocs/devportal/commit/37296e1e9fecf68a11bad4505175e45f44edabd4))
+* **navigation:** add navigation entries for cms rich text ([4d33912](https://github.com/vtexdocs/devportal/commit/4d33912f23511f1aa6dde5309c0a6ebfbb2b1d59))
+
+
+### Bug Fixes
+
+* **navigation.json:** date the User Rights release note to 2026-10-09 ([ece9c34](https://github.com/vtexdocs/devportal/commit/ece9c34295aa47d5a20fcbe89944d359a3fc979a))
+
+
+### Docs
+
+* add redirects for rates-and-benefits and vtex shipping network overviews ([01bdcec](https://github.com/vtexdocs/devportal/commit/01bdcec50d5115ca8bed8e6f2c5ce0f222ea6896))
+* add redirects for removed api overview guides ([f16b083](https://github.com/vtexdocs/devportal/commit/f16b083f49b18b1caf8803656e5e0beaf6445252))
+* adding to navigation ([7759d7d](https://github.com/vtexdocs/devportal/commit/7759d7dd3a1be817fa03eb77941f97d1b7b67f46))
+* adding two new endpoints ([4828ff5](https://github.com/vtexdocs/devportal/commit/4828ff5e6bbe536e72da7cb1ed22d1d23b6972f7))
+* create personal data category in api reference ([2a7ad2e](https://github.com/vtexdocs/devportal/commit/2a7ad2ec8dcbb519de22facaf436dd03824bd3ae))
+* remove price simulations api card and its overview redirect ([1c4ddc3](https://github.com/vtexdocs/devportal/commit/1c4ddc394601e1fc409351edb71e4c0ca8937090))
+* update Master Data v2 personal data release note slug to 2026-10-14 (EDU-17349) ([bfe6981](https://github.com/vtexdocs/devportal/commit/bfe6981b89d10365cc30c1dfb4c3a5bda277c381))
+
+
+### Chore
+
+* **navigation.json:** update nav ([8415241](https://github.com/vtexdocs/devportal/commit/8415241911ce0fc9bf098375aeebbacd2263da78))
+* **navigation.json:** update navigation'' ([76f18bf](https://github.com/vtexdocs/devportal/commit/76f18bf0e179f283ba24a1420cded8dcf9f9a2c2))
+* remove dead readme-api-md paths from readmeAPIS.json ([18cbb18](https://github.com/vtexdocs/devportal/commit/18cbb18f1aa9031b7319499a7b7d2d14c509e566))
+
+### [2.1.3](https://github.com/vtexdocs/devportal/compare/v2.1.2...v2.1.3) (2026-10-08)
+
+
+### Features
+
+* **feedback.ts:** enable feedback - ask assistant ([2afccc3](https://github.com/vtexdocs/devportal/commit/2afccc3a030bf1e02aee1356a3732ff53186e5a7))
+* **navigation.json:** update faststore release notes from navigation.json ([f554b08](https://github.com/vtexdocs/devportal/commit/f554b080d79550965ff94d391b24011a84025099))
+* **netlify.toml:** add 308 redirect for faststore release notes update ([d5725e3](https://github.com/vtexdocs/devportal/commit/d5725e3f8faa385d570044966a036055d80faac9))
+* **netlify.toml:** add redirect for internationalization feature documentation ([96357e3](https://github.com/vtexdocs/devportal/commit/96357e316f816bf56d8e6350bf7674be8cb58915))
+
+
+### Bug Fixes
+
+* **navigation.json:** update slug for faststore release notes version 4.9.0 ([0a66bf0](https://github.com/vtexdocs/devportal/commit/0a66bf01becc554f6c77d9e172bd24f8fc4a0f54))
+
+
+### Chore
+
+* **package.json:** update @vtexdocs/components to version 7.0.17 ([c46b33a](https://github.com/vtexdocs/devportal/commit/c46b33a7e89cb8afd4d863ef49b6fc5d72f66cfc))
+
+### [2.1.2](https://github.com/vtexdocs/devportal/compare/v2.1.1...v2.1.2) (2026-10-07)
+
+
+### Bug Fixes
+
+* pin components preview to rebuilt commit ([4ef4089](https://github.com/vtexdocs/devportal/commit/4ef4089c93296beaa3f348e3c5b94edae8b9ff12))
+
+
+### Chore
+
+* **package.json:** update @vtexdocs/components version to 7.0.15 ([a46acaa](https://github.com/vtexdocs/devportal/commit/a46acaad85535441b04f411bb0a5bf4346979268))
+* **package.json:** update @vtexdocs/components version to a specific branch for feedback component ([7d5e9e0](https://github.com/vtexdocs/devportal/commit/7d5e9e0906c334dab795a2c81ec08c6e19f43f39))
+* **yarn.lock:** update @vtexdocs/components ([2b0289c](https://github.com/vtexdocs/devportal/commit/2b0289cf1a4b258c9a85e1f155a9dc192e906aaa))
+
+### [2.1.1](https://github.com/vtexdocs/devportal/compare/v2.1.0...v2.1.1) (2026-10-06)
+
+
+### Chore
+
+* **package.json:** update @vtexdocs/components version to 7.0.14 ([66fb972](https://github.com/vtexdocs/devportal/commit/66fb97299476cedc3cf882d4a25c9bf340c50f46))
+
+## [2.1.0](https://github.com/vtexdocs/devportal/compare/v2.0.3...v2.1.0) (2026-10-06)
+
+
+### Features
+
+* **layout.tsx:** add ai assistant ([33403c3](https://github.com/vtexdocs/devportal/commit/33403c3d1e05494a3649ef63b74592409364ef79))
+* **navigation.json:** add faststore session and cart validation fix entry ([5339ce6](https://github.com/vtexdocs/devportal/commit/5339ce6b0f556ec24b803568b638b17d35001264))
+* **navigation.json:** add october category with faststore release entry ([4893699](https://github.com/vtexdocs/devportal/commit/48936990c3a01ce58303627c1ecece427e636f38))
+
+
+### Style
+
+* **page-header:** update page header styles ([c33796e](https://github.com/vtexdocs/devportal/commit/c33796e982ee5595bb5ed277dd816b8e617b8c1e))
+
+
+### Chore
+
+* **package.json:** bump components version ([cc1a646](https://github.com/vtexdocs/devportal/commit/cc1a6463b5476a5b4e12fd320d309c39ae6ae0d3))
+* **package.json:** update vtexdocs/components package ([bea91d7](https://github.com/vtexdocs/devportal/commit/bea91d72ff5531636294aba80f0bab7dac05e957))
+
+### [2.0.3](https://github.com/vtexdocs/devportal/compare/v2.0.2...v2.0.3) (2026-10-02)
+
+
+### Bug Fixes
+
+* **navigation.json:** fix ([c3321fb](https://github.com/vtexdocs/devportal/commit/c3321fb5afb49379b968ae8e4f6d57cef5fb5011))
+
+
+### Docs
+
+* add Managing B2B prospects to navigation ([46cdca7](https://github.com/vtexdocs/devportal/commit/46cdca75f5b9752032091a1b48edbc05ae7c9206))
+* **navigation.json:** add orderForm fields reference to Checkout ([5cfe21b](https://github.com/vtexdocs/devportal/commit/5cfe21b4b07c2541e3b75966078fa53abb4df919))
+
+### [2.0.2](https://github.com/vtexdocs/devportal/compare/v2.0.1...v2.0.2) (2026-10-01)
+
+
+### Features
+
+* **navigation.json:** add authentication section to api extensions navigation ([e566c4b](https://github.com/vtexdocs/devportal/commit/e566c4bc4bc2b33a57f787e21cc4324533ae6a8a))
+* **navigation.json:** add entry for overriding native component ([a91997c](https://github.com/vtexdocs/devportal/commit/a91997cadadb9e58cddd50da118cd8280c63c635))
+* **navigation.json:** add Master Data API v2 reindex announcement ([a3af3d6](https://github.com/vtexdocs/devportal/commit/a3af3d63c28c8c06b3525b41a9ea6954cd1bb189))
+* **navigation.json:** update name for overriding native component ([09629cf](https://github.com/vtexdocs/devportal/commit/09629cfed4a5d487df061149a07eb2e6e19a04d4))
+* **navigation.json:** update navigation for cms section ([e0616fa](https://github.com/vtexdocs/devportal/commit/e0616fac80f1cfc0b20cf278be198e1b6b22dff9))
+* **netlify.toml:** add redirects for cms and faststore guides ([7bc2e21](https://github.com/vtexdocs/devportal/commit/7bc2e21cdf027473ea0f545ae9012ff8ece3cccc))
+
+
+### Bug Fixes
+
+* **navigation.json:** fix confirm batch inventory endpoint path ([cd55305](https://github.com/vtexdocs/devportal/commit/cd55305dcb8b91100ed96b61bf08333dbe9c9a12))
+* **navigation.json:** use unique slug for batch operations category ([2f6f0cd](https://github.com/vtexdocs/devportal/commit/2f6f0cdab29f36de729b8e4726307d42a65dbf83))
+
+### [2.0.1](https://github.com/vtexdocs/devportal/compare/v2.0.0...v2.0.1) (2026-09-25)
+
+
+### Features
+
+* add FastStore monorepo section to navigation ([e25da01](https://github.com/vtexdocs/devportal/commit/e25da01bae0c41ceedee48cb377da2a163bae9e4))
+* add FastStore WebOps preview note to navigation ([b330e5b](https://github.com/vtexdocs/devportal/commit/b330e5bd540fb3d6b96ca347f61591f6db4b462c))
+* add redirects for Faststore monorepo documentation ([e9a2eb5](https://github.com/vtexdocs/devportal/commit/e9a2eb583bdc09f31959b174295781957512d033))
+* **navigation.json:** add checkout ui settings guide ([3c3ecd0](https://github.com/vtexdocs/devportal/commit/3c3ecd065ba3bad9734e5197ec33c7b00f4973f7))
+* **navigation.json:** add delivery and pickup hashes endpoint and release note ([42493bb](https://github.com/vtexdocs/devportal/commit/42493bbb0b2ed5805383d0133b4c2f311f97fe38))
+* **navigation.json:** add faststore release notes for version 4.8.0 ([537220b](https://github.com/vtexdocs/devportal/commit/537220b9322a793e36739eb663a9f83f5bfb23a1))
+* **navigation.json:** add section for cms graphql api ([e4693eb](https://github.com/vtexdocs/devportal/commit/e4693eb33d9b074995f6876717da586e79dbcb0a))
+* **netlifly.toml:** add redirect for migrating store framework to Faststore ([d6999ab](https://github.com/vtexdocs/devportal/commit/d6999abd7f4fd68da6ee1402305b95091d018082))
+
+
+### Bug Fixes
+
+* **nav:** update API endpoints in navigation.json to include '/api' prefix ([9c4ea0c](https://github.com/vtexdocs/devportal/commit/9c4ea0cc31df0a73a2af86f5703aea2fb343aee7))
+* **netlify.toml:** add redirects for developing and customizing components ([6731500](https://github.com/vtexdocs/devportal/commit/6731500c44f5ff67641b46c2857edca3ba77391b))
+* **preview.ts:** update auth flow ([2c27e8b](https://github.com/vtexdocs/devportal/commit/2c27e8b942999edf8db0950447600a770bc32d62))
+* title of storefront migration guide ([778c7ab](https://github.com/vtexdocs/devportal/commit/778c7ab64296277e1919a659e0021f0a06af73c0))
+
+
+### Refactoring
+
+* **navigation.json:** organize legacy headles cms section and component customization ([4818d67](https://github.com/vtexdocs/devportal/commit/4818d6703e7e1b678bbecd96db4c8c7587d2790d))
+* **navigation.json:** remove outdated integration app template section ([c996513](https://github.com/vtexdocs/devportal/commit/c996513940e9a10e3e5e4e956432589481187a19))
+* **package.json:** update vtexdocs/components and release page ([93e7c72](https://github.com/vtexdocs/devportal/commit/93e7c722a399c89f3b2d764dec40c61d658f1a96))
+
+
+### Docs
+
+* add Authenticator user lookup endpoints to nav ([9171e04](https://github.com/vtexdocs/devportal/commit/9171e04f2f3a43db43ae2e34495ca08f6d625cc0))
+* fixing multi-language urls indexing ([2b1191b](https://github.com/vtexdocs/devportal/commit/2b1191b8af04e40cf5250e10e2f64f35e6e13bc8))
+
+## [2.0.0](https://github.com/vtexdocs/devportal/compare/v1.46.0...v2.0.0) (2026-09-09)
+
+
+### Features
+
+* **components:** refactoring ([efc7f54](https://github.com/vtexdocs/devportal/commit/efc7f544c8c2549dbb820b73c75fa68a98a77c24))
+* **navigation.json:** add faststore release notes for v4.7.0 ([8399501](https://github.com/vtexdocs/devportal/commit/83995011073801db1a3c23bcc650080f15405ad1))
+* **navigation.json:** add missing release notes entries for August and September 2026 ([e741b32](https://github.com/vtexdocs/devportal/commit/e741b32e769ef188a9d7747be66c2cc4bc04c723))
+* **navigation.json:** add section for working with development branches ([2ab964c](https://github.com/vtexdocs/devportal/commit/2ab964c09dfb0196a36b286fba114ff5ef2ad219))
+* **package.json:** improve sidebar and release notes page responsiviness ([be3d377](https://github.com/vtexdocs/devportal/commit/be3d377415dbb9a8401eb7c6cf7ae585d7a96c55))
+
+
+### Bug Fixes
+
+* **netlify.toml:** add redirects for custom newsletter analytics events ([43ea741](https://github.com/vtexdocs/devportal/commit/43ea7410f636be6d32df16a388324ab7f42222e0))
+* **netlify.toml:** add redirects for faststore getting started ([1ac404c](https://github.com/vtexdocs/devportal/commit/1ac404cab5be6b50174ba15375e08221ef7e9056))
+* pagination format ([30429f1](https://github.com/vtexdocs/devportal/commit/30429f1bf282fd416f0e3671030fb5caecc9b49c))
+
+
+### Chore
+
+* add product recommendations to nav, fix search app slug typos ([66795db](https://github.com/vtexdocs/devportal/commit/66795db7c4a596c13bee0a6629401b731a5d423e))
+* move Checkout Extensibility nav entries under B2B Buyer Portal ([1e11a51](https://github.com/vtexdocs/devportal/commit/1e11a51929cfa84e8d1686ea7ab5cb5f4f59af65))
+
+
+### Docs
+
+* **navigation.json:** add new articles to navigation ([eedd06d](https://github.com/vtexdocs/devportal/commit/eedd06d4766efa26f4189f7c343243d4a6db654d))
+
+
+### Refactoring
+
+* **pages:** use unified components from @vtexdocs/components ([7ae7667](https://github.com/vtexdocs/devportal/commit/7ae7667e8649ed266dd917a4a7d7e5ee8cb0374c))
+
+## [1.46.0](https://github.com/vtexdocs/devportal/compare/v1.45.0...v1.46.0) (2026-08-27)
+
+
+### Features
+
+* **algolia-openapi-sitemap.xml:** index hash api reference ([e65b5ac](https://github.com/vtexdocs/devportal/commit/e65b5ac062a7aac2895e104423ed9c8715661777))
+* **api-reference:** improve rendering time ([110b539](https://github.com/vtexdocs/devportal/commit/110b539192f8a0332dcd43269b6f31284c439f62))
+
+
+### Bug Fixes
+
+* **api-reference:** fix overview links ([a254b80](https://github.com/vtexdocs/devportal/commit/a254b80bbbaa09a0d74113b306923b85af0c354e))
+
+
+### Chore
+
+* **package.json:** update vtexdocs/components version ([4912b8a](https://github.com/vtexdocs/devportal/commit/4912b8af5733585b4f79d22236b8b6ca7c9ec1d6))
+
+## [1.45.0](https://github.com/vtexdocs/devportal/compare/v1.44.1...v1.45.0) (2026-08-27)
+
+
+### Features
+
+* **package.json:** upgrade components package to improve search ([3ba3a79](https://github.com/vtexdocs/devportal/commit/3ba3a79e5cd060b17926d55cf1b8561eb1db974b))
+
+
+### Chore
+
+* add search analytics tracking guides to Search category nav ([9870454](https://github.com/vtexdocs/devportal/commit/98704546af25717b3d5e3b6cc8aa2ab2e0a8c5a4))
+
+### [1.44.1](https://github.com/vtexdocs/devportal/compare/v1.44.0...v1.44.1) (2026-08-26)
+
+
+### Bug Fixes
+
+* **netlify.toml:** add redirects for faststore migration ([9788916](https://github.com/vtexdocs/devportal/commit/9788916505e8ca6fc3503e99ee1ba7b3dc9b357f))
+
+
+### Style
+
+* **api-reference.ts:** update image size ([7a123eb](https://github.com/vtexdocs/devportal/commit/7a123ebcb38d46ebde1681217c424e563a59bd23))
+
+
+### Chore
+
+* **navigation.json:** update navigation ([c29230a](https://github.com/vtexdocs/devportal/commit/c29230a41122949b121e027adbb3a13f073c6e48))
+
+## [1.44.0](https://github.com/vtexdocs/devportal/compare/v1.43.0...v1.44.0) (2026-08-25)
+
+
+### Features
+
+* **navigation.json:** add faststore release notes entry for version 4.6.0 ([7f44c09](https://github.com/vtexdocs/devportal/commit/7f44c0982fb82cdd379672d2ee1b7506dd518614))
+* **rapidoc:** update rapidoc to improve api reference rendering ([f35ee2f](https://github.com/vtexdocs/devportal/commit/f35ee2f51eb5b9c113ad495b84489fd3b832dd37))
+
+
+### Chore
+
+* **nav:** update release note slug/date ([3a26906](https://github.com/vtexdocs/devportal/commit/3a2690676034fc53d9e9cb869c1360b6f0363f9e))
+
+## [1.43.0](https://github.com/vtexdocs/devportal/compare/v1.42.1...v1.43.0) (2026-08-22)
+
+
+### Features
+
+* **navigation.json:** add entry for august 2026 category ([c97285d](https://github.com/vtexdocs/devportal/commit/c97285d60e061865647c71a427554d0b947343ee))
+* **navigation.json:** add entry for cms content modeling for headless stores ([271d772](https://github.com/vtexdocs/devportal/commit/271d77268856aef91c11cd8cbe4aa0c8d1af4e4a))
+* **navigation.json:** add entry for defining components for headless stores ([3480baf](https://github.com/vtexdocs/devportal/commit/3480bafa277d390a154b28359204767b1c96edff))
+* **navigation.json:** add new section for VTEX Business models with detailed implementation guides ([8a8dbfa](https://github.com/vtexdocs/devportal/commit/8a8dbfa6a06bf5051576aab7a40b8ed6ca171355))
+* **navigation.json:** add product recommendations section entry to navigation ([2896684](https://github.com/vtexdocs/devportal/commit/28966848206182830cf25abb717832c015c93afd))
+* seed in header, always emit all three section headers, sampled pages section ([f77e94e](https://github.com/vtexdocs/devportal/commit/f77e94e6c5798921c1d5b32b03b8f47ff3662cad))
+
+
+### Bug Fixes
+
+* add timeout and retry to component tests step ([df7aa4a](https://github.com/vtexdocs/devportal/commit/df7aa4ab4bb72b1d735094695bb0b2183ecac135))
+* cap integration test step at 60 minutes to prevent job timeout ([8768931](https://github.com/vtexdocs/devportal/commit/87689317df5ecf8e08f7a1ab7556a9a8fd2f7965))
+* **ci:** tighten Cypress job timeout and run headless ([a14cd43](https://github.com/vtexdocs/devportal/commit/a14cd430b8ee9ce179a40b8c3117d0620cc4a518))
+* classify http and load_timeout failures separately in doc-pages spec ([1216a33](https://github.com/vtexdocs/devportal/commit/1216a334c1a6a7ed52a5aad4279da30a6f497e5a))
+* count distinct failing tests in summary report ([8b8bf2d](https://github.com/vtexdocs/devportal/commit/8b8bf2d634ca8fd839589b26c7fecfd6309f251f))
+* **cypress:** fail fast on stalled api guides visits ([c7dd0bf](https://github.com/vtexdocs/devportal/commit/c7dd0bf4705bdb2dc1115e114bc89abe9fb66986))
+* guard summary report against Cypress crash producing false success ([6daa63b](https://github.com/vtexdocs/devportal/commit/6daa63b2df6ade0c4294f7ea56fd060f0a5ff8f1))
+* make documentation page sampling deterministic ([979fef2](https://github.com/vtexdocs/devportal/commit/979fef20eadb37d6abe831ad6acbbc4cb2156b3c))
+* **netlify.toml:** add redirects for custom newsletter analytics ([2da41b3](https://github.com/vtexdocs/devportal/commit/2da41b3bfd539bf49d193d72e4a019101e62e4e2))
+* reduce cypress docs test retries ([afdae60](https://github.com/vtexdocs/devportal/commit/afdae60b2fc045a55d487d325316f3a95cd0b02f))
+* rename tradename nav slug and add redirect ([9e8a93f](https://github.com/vtexdocs/devportal/commit/9e8a93f30b58aee0b5d9250f2ae7a9ef0fecb752))
+* reorder tests summary comment ([2cc0302](https://github.com/vtexdocs/devportal/commit/2cc0302ba6cb16a8a8d48ecd5cfd34207077b088))
+* replace writeLog with structured JSONL failure records ([d496b31](https://github.com/vtexdocs/devportal/commit/d496b31f1e639a3887ab54cc3268b301761ce8bb))
+* show failure type label when message is empty in infra section ([17af4fe](https://github.com/vtexdocs/devportal/commit/17af4fe4caf6a2235b712e6ba62930e1a9c54869))
+* split summary into content regressions and preview infrastructure ([d790bee](https://github.com/vtexdocs/devportal/commit/d790beeb7f2a95bcfac09ecbf464882414516b61))
+* **tests:** always register guideLoadTimeout alias in beforeEach ([b3b776e](https://github.com/vtexdocs/devportal/commit/b3b776e91e58b6c8a5a2c7d3998e539598a5b27c))
+* **tests:** click last visible desktop TOC entry ([bc362c5](https://github.com/vtexdocs/devportal/commit/bc362c5644e4d9e109d14a236619cc933e9e03c0))
+* **tests:** detach Cypress load-timeout fail handler to prevent leak ([d176b69](https://github.com/vtexdocs/devportal/commit/d176b693ed54a74546619e230bbb857b371fccd0))
+* **tests:** match Next.js TOC links with hash in path ([738584c](https://github.com/vtexdocs/devportal/commit/738584c2bbf4f154ecf800119134e35fdfd21652))
+* **tests:** target desktop table of contents in api-guides spec ([0cd3e83](https://github.com/vtexdocs/devportal/commit/0cd3e831232795c0dd03d03570cd3c24a8225690))
+* truncate test lists to 5 items with collapsible overflow ([2ffe296](https://github.com/vtexdocs/devportal/commit/2ffe29607d6568f64682f0642b9d21be5fcdbf38))
+* wrap sampled pages list in collapsible details block ([ba1acf8](https://github.com/vtexdocs/devportal/commit/ba1acf82fc95106ebc3dfeebc18b142f1f225518))
+
+
+### CI
+
+* **cypress:** run integration after component retries ([34898f5](https://github.com/vtexdocs/devportal/commit/34898f5e5e57876d5022e015c64ac3a66a526d38))
+
+
+### Tests
+
+* add cypress search helpers ([3e47ac3](https://github.com/vtexdocs/devportal/commit/3e47ac3e2b984d5b1a63380dec239ace204c96cf))
+* add unit tests for summary-report utils and wire into CI ([fc66c96](https://github.com/vtexdocs/devportal/commit/fc66c9697738042975c48453711f7171d4c5922b))
+* **cypress:** fix sidebar collapse assertions in api-guides spec ([3d00a62](https://github.com/vtexdocs/devportal/commit/3d00a62c813a91662ff0f60e7061213227aee2e2))
+* **cypress:** harden api docs spec startup ([8d02285](https://github.com/vtexdocs/devportal/commit/8d02285fc3d5f1d4996da9d908a2f298f493a83f))
+* **cypress:** reduce deploy preview load stalls ([6f98b39](https://github.com/vtexdocs/devportal/commit/6f98b396f9780cff6051396c10489c60b2940c7a))
+* **cypress:** reduce docs preview false failures ([af1c095](https://github.com/vtexdocs/devportal/commit/af1c095db6b0a03b64628f34f1bf1d968f35fe68))
+* **cypress:** replace cy.wait(10000) with waitForRapiDocReady() in api-reference spec ([017a661](https://github.com/vtexdocs/devportal/commit/017a6616a3de99bd88a5bc8fd3083ad5004cab4e))
+* **cypress:** stabilize api docs regression specs ([e430c25](https://github.com/vtexdocs/devportal/commit/e430c25c169c2c5d6220dbf58b7532274566c8cb))
+* **cypress:** start api docs specs on document routes ([432a936](https://github.com/vtexdocs/devportal/commit/432a936a52f30c76e0aebc4f463b3315ce0eb40e))
+* harden remaining cypress nav checks ([fe3568d](https://github.com/vtexdocs/devportal/commit/fe3568dffc06d95fe9e267dcf731b45c975a442b))
+* reduce preview flake in cypress specs ([2ab3014](https://github.com/vtexdocs/devportal/commit/2ab3014cd6318388215c0045a3e0b751ff596449))
+* relax preview load waits for cypress ([2066e66](https://github.com/vtexdocs/devportal/commit/2066e6652a1c03c7c8212e1c53e8464c0b2270ad))
+* remove hanging guide navigation path ([e644dd7](https://github.com/vtexdocs/devportal/commit/e644dd776dd6a26bd0f4b50fcb14b49d27964db6))
+* reset cypress bootstrap routes ([6b06208](https://github.com/vtexdocs/devportal/commit/6b06208fcfb268a7172493635191153eee7685da))
+* shorten cypress preview waits ([af9064f](https://github.com/vtexdocs/devportal/commit/af9064fbdf68c4e1f4506db9379ab5b60a736657))
+* stabilize remaining nav-bug cypress checks ([df0eccc](https://github.com/vtexdocs/devportal/commit/df0eccc4766a45736f30fcc6f69318514e77e452))
+* wrap visitGuidePage with visitPageAllowingLoadTimeout (PIV-003) ([892f966](https://github.com/vtexdocs/devportal/commit/892f9665a3f80d61fc81904809905bbeb67cea83))
+
+
+### Chore
+
+* ignore local claude settings file ([130c4c7](https://github.com/vtexdocs/devportal/commit/130c4c7d3c7780baacee3136caeeaf934634fd5c))
+* **package.json:** update components package and improve styles ([235637d](https://github.com/vtexdocs/devportal/commit/235637d2feb7a20401d939c6323fad85455873f5))
+* remove task plan from pr ([dc58f07](https://github.com/vtexdocs/devportal/commit/dc58f076496b1cf81147c041213139a296135e7f))
+* reorder API Reference navigation for B2B taxonomy alignment ([e30da76](https://github.com/vtexdocs/devportal/commit/e30da76e81f4a701805bcc8eeb684a3d01f72e22))
+* sync yarn.lock with @vtexdocs/components v6.1.1 from main ([3971f88](https://github.com/vtexdocs/devportal/commit/3971f88cec3198bac913f1c4958b99639d8ed017))
+
+
+### Style
+
+* **index.tsx:** update landing page and styles ([45677a0](https://github.com/vtexdocs/devportal/commit/45677a04e979849fc65e1ba4ba3305244a397f92))
+
 ### [1.42.1](https://github.com/vtexdocs/devportal/compare/v1.42.0...v1.42.1) (2026-08-05)
 
 

@@ -4,6 +4,42 @@ included_files = ["node_modules/sharp/**/*", "node_modules/@img/**/*", "./github
 
 [[redirects]]
 force = true
+from = "/updates/release-notes/2026-09-30-faststore-release-notes-4-9-0"
+status = 308
+to = "/updates/release-notes/2026-10-01-faststore-release-notes-4-9-0"
+
+[[redirects]]
+force = true
+from = "/docs/guides/cms-creating-a-new-section"
+status = 308
+to = "/docs/guides/faststore/developing-and-customizing-components-creating-a-new-section-cms"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/2-starting-the-project"
+status = 308
+to = "/docs/guides/faststore/getting-started-2-starting-the-project"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/getting-started-faststore-v1-to-v4"
+status = 308
+to = "/docs/guides/faststore/getting-started-upgrading-faststore-to-v4"
+
+[[redirects]]
+force = true
+from = "/docs/faststore/implementing-custom-newsletter-analytics-events"
+status = 308
+to = "/docs/guides/faststore/analytics-implementing-custom-newsletter-analytics-events"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/implementing-custom-newsletter-analytics-events"
+status = 308
+to = "/docs/guides/faststore/analytics-implementing-custom-newsletter-analytics-events"
+
+[[redirects]]
+force = true
 from = "/docs/guides/faststore/styling-icons"
 status = 308
 to = "/docs/guides/faststore/managing-icons-iconography"
@@ -118,6 +154,12 @@ to = "/docs/guides/faststore/storefront-features-handling-third-party-scripts"
 
 [[redirects]]
 force = true
+from = "/docs/guides/faststore/storefront-features-handling-internationalization-with-the-localization-feature"
+status = 308
+to = "/docs/guides/faststore/localization-feature-handling-internationalization-with-the-localization-feature"
+
+[[redirects]]
+force = true
 from = "/docs/guides/faststore/developer-tools-enablecypressextension"
 status = 308
 to = "/docs/guides/faststore/developer-tools-custom-cypress"
@@ -157,6 +199,30 @@ force = true
 from = "/docs/guides/faststore/building-sections-overview"
 status = 308
 to = "/docs/guides/faststore/developing-and-overriding-components-overview"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/developing-and-overriding-components-overview"
+status = 308
+to = "/docs/guides/faststore/developing-and-customizing-components-overview"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/developing-and-overriding-components-list-of-native-sections"
+status = 308
+to = "/docs/guides/faststore/developing-and-customizing-components-list-of-native-sections"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/developing-and-overriding-components-experimental-exports-hooks-and-components"
+status = 308
+to = "/docs/guides/faststore/developing-and-customizing-components-experimental-exports-hooks-and-components"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/developing-and-overriding-components-creating-a-new-section"
+status = 308
+to = "/docs/guides/faststore/headless-cms-creating-a-new-section-legacy"
 
 [[redirects]]
 force = true
@@ -2478,3 +2544,105 @@ force = true
 from = "/docs/guides/how-to-configure-tradename-to-use-in-the-organization-search-field"
 status = 308
 to = "/docs/guides/configure-tradename"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/getting-started-migrating-store-framework-to-faststore"
+status = 308
+to = "/docs/guides/migrating-store-framework-to-faststore"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/monorepo-overview"
+status = 308
+to = "/docs/guides/faststore-monorepo-overview"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/monorepo-creating-new-projects"
+status = 308
+to = "/docs/guides/monorepo-creating-new-projects"
+
+[[redirects]]
+force = true
+from = "/docs/guides/faststore/monorepo-use-cases"
+status = 308
+to = "/docs/guides/monorepo-use-cases"
+
+[[redirects]]
+force = true
+from = "/docs/guides/buyer-organizations-api-overview"
+status = 308
+to = "/docs/api-reference/buyer-organizations"
+
+[[redirects]]
+force = true
+from = "/docs/guides/catalog-api-overview"
+status = 308
+to = "/docs/api-reference/catalog-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/checkout-api-overview"
+status = 308
+to = "/docs/api-reference/checkout-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/logistics-api-overview"
+status = 308
+to = "/docs/api-reference/logistics-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/marketplace-api-overview"
+status = 308
+to = "/docs/api-reference/marketplace-apis"
+
+[[redirects]]
+force = true
+from = "/docs/guides/orders-api-overview"
+status = 308
+to = "/docs/api-reference/orders-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/policy-engine-api-overview"
+status = 308
+to = "/docs/api-reference/policies-system-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/pricing-api-overview"
+status = 308
+to = "/docs/api-reference/pricing-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/reviews-and-ratings-api-overview"
+status = 308
+to = "/docs/api-reference/reviews-and-ratings-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/search-api-overview"
+status = 308
+to = "/docs/api-reference/search-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/rates-and-benefits-api-overview"
+status = 308
+to = "/docs/api-reference/promotions-and-taxes-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/vtex-shipping-network-api-overview"
+status = 308
+to = "/docs/api-reference/vtex-shipping-network-api"
+
+[[redirects]]
+force = true
+from = "/docs/guides/vtex-my-account"
+status = 308
+to = "/docs/apps/vtex.my-account"
