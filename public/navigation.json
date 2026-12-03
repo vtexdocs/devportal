@@ -20149,8 +20149,8 @@
           "type": "category",
           "children": [
             {
-              "name": "November",
-              "slug": "november-2026",
+              "name": "December",
+              "slug": "december-2026",
               "origin": "",
               "type": "category",
               "children": [
@@ -20160,7 +20160,15 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
-                },
+                }
+              ]
+            },
+            {
+              "name": "November",
+              "slug": "november-2026",
+              "origin": "",
+              "type": "category",
+              "children": [
                 {
                   "name": "VTEX OAuth provider: Standard access for AI agents and partner apps",
                   "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps",
