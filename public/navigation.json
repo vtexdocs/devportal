@@ -20176,6 +20176,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "FastStore Release Notes — Version 4.12.0",
+                  "slug": "2026-12-08-faststore-release-notes-4-12-0",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "FastStore: Keep PLP prices and stock up to date with `revalidatePLP`",
                   "slug": "2026-12-03-faststore-revalidate-plp",
                   "origin": "",
