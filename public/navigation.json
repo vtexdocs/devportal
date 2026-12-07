@@ -16497,7 +16497,7 @@
           ]
         },
         {
-          "name": "VTEX IO Observability overview",
+          "name": "VTEX IO Observability",
           "slug": "vtex-io-observability-overview",
           "origin": "",
           "type": "markdown",
@@ -16510,7 +16510,7 @@
               "children": []
             },
             {
-              "name": "VTEX IO Observability plugin for Grafana",
+              "name": "VTEX IO Observability plugin",
               "slug": "vtex-io-observability-plugin",
               "origin": "",
               "type": "markdown",
