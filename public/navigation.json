@@ -2955,6 +2955,28 @@
               "children": []
             },
             {
+              "name": "Search Delivery Filters",
+              "slug": "search-delivery-filters",
+              "origin": "",
+              "type": "markdown",
+              "children": [
+                {
+                  "name": "Implementing Search Delivery Filters in Store Framework",
+                  "slug": "search-delivery-filters-store-framework",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": "Implementing Search Delivery Filters in headless stores",
+                  "slug": "search-delivery-filters-headless",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "Tracking search analytics events in headless web stores",
               "slug": "tracking-search-analytics-events-in-headless-web-stores",
               "origin": "",
