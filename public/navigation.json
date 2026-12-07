@@ -2948,7 +2948,7 @@
               "children": []
             },
             {
-              "name": "Delivery promise for headless stores (Beta)",
+              "name": "Delivery promise for headless stores",
               "slug": "delivery-promise-for-headless-stores",
               "origin": "",
               "type": "markdown",
@@ -19358,7 +19358,7 @@
                   "children": []
                 },
                 {
-                  "name": "Setting up Delivery Promise components (Beta)",
+                  "name": "Setting up Delivery Promise components",
                   "slug": "setting-up-delivery-promise-components",
                   "origin": "",
                   "type": "markdown",
