@@ -13626,6 +13626,105 @@
           ]
         },
         {
+          "name": "VTEX IO Observability API",
+          "slug": "observability-api",
+          "origin": "",
+          "type": "openapi",
+          "children": [
+            {
+              "name": "Logs",
+              "slug": "observability-api-logs",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Query logs",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/logs/-tenant-/query",
+                  "children": []
+                },
+                {
+                  "name": "Get logs fields",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/logs/-tenant-/fields",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Metrics",
+              "slug": "observability-api-metrics",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Query metrics",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/metrics/-tenant-/query",
+                  "children": []
+                },
+                {
+                  "name": "Get metrics fields",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/metrics/-tenant-/fields",
+                  "children": []
+                },
+                {
+                  "name": "Get metric names",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/metrics/-tenant-/-app-/names",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Apps",
+              "slug": "observability-api-apps",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Get apps",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/-tenant-/apps",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Capabilities",
+              "slug": "observability-api-capabilities",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Get capabilities",
+                  "slug": "observability-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/extensions/observability/capabilities",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "Authenticator",
           "slug": "authenticator-api",
           "origin": "",
@@ -16391,6 +16490,28 @@
             {
               "name": "Seller Portal Edition App",
               "slug": "seller-portal-edition-app",
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "VTEX IO Observability overview",
+          "slug": "vtex-io-observability-overview",
+          "origin": "",
+          "type": "markdown",
+          "children": [
+            {
+              "name": "VTEX IO Observability API guide",
+              "slug": "vtex-io-observability-api-guide",
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": "VTEX IO Observability plugin for Grafana",
+              "slug": "vtex-io-observability-plugin",
               "origin": "",
               "type": "markdown",
               "children": []
