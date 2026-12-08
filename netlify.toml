@@ -2646,3 +2646,9 @@ force = true
 from = "/docs/guides/vtex-my-account"
 status = 308
 to = "/docs/apps/vtex.my-account"
+
+[[redirects]]
+force = true
+from = "/updates/release-notes/2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps"
+status = 308
+to = "/updates/release-notes/2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents"

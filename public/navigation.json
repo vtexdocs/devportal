@@ -2948,11 +2948,33 @@
               "children": []
             },
             {
-              "name": "Delivery promise for headless stores (Beta)",
+              "name": "Delivery promise for headless stores",
               "slug": "delivery-promise-for-headless-stores",
               "origin": "",
               "type": "markdown",
               "children": []
+            },
+            {
+              "name": "Search Delivery Filters",
+              "slug": "search-delivery-filters",
+              "origin": "",
+              "type": "markdown",
+              "children": [
+                {
+                  "name": "Implementing Search Delivery Filters in Store Framework",
+                  "slug": "search-delivery-filters-store-framework",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": "Implementing Search Delivery Filters in headless stores",
+                  "slug": "search-delivery-filters-headless",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
             },
             {
               "name": "Tracking search analytics events in headless web stores",
@@ -3098,6 +3120,13 @@
                       "children": []
                     },
                     {
+                      "name": "Integrating Story ads",
+                      "slug": "integrating-story-ads",
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
                       "name": "Placement naming conventions",
                       "slug": "placement-naming-conventions",
                       "origin": "",
@@ -3227,6 +3256,49 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
+                },
+                {
+                  "name": "VTEX Ads Stories Package Quickstart",
+                  "slug": "vtex-ads-stories-package-quickstart",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": [
+                    {
+                      "name": "VTEX Ads Stories Package Configuration",
+                      "slug": "vtex-ads-stories-package-configuration",
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": "VTEX Ads Stories Package Layout and Player",
+                      "slug": "vtex-ads-stories-package-layout-and-player",
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": "VTEX Ads Stories Package Product Hydration",
+                      "slug": "vtex-ads-stories-package-product-hydration",
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": "VTEX Ads Stories Package Events",
+                      "slug": "vtex-ads-stories-package-events",
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": "VTEX Ads Stories Package Content Security Policy",
+                      "slug": "vtex-ads-stories-package-content-security-policy",
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    }
+                  ]
                 }
               ]
             },
@@ -18443,6 +18515,13 @@
                   "children": []
                 },
                 {
+                  "name": "Implementing VTEX Ads Stories in FastStore",
+                  "slug": "faststore/storefront-features-implementing-vtex-ads-stories-in-faststore",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Managing product images in specific contexts",
                   "slug": "faststore/storefront-features-managing-product-images-in-specific-contexts",
                   "origin": "",
@@ -19301,7 +19380,7 @@
                   "children": []
                 },
                 {
-                  "name": "Setting up Delivery Promise components (Beta)",
+                  "name": "Setting up Delivery Promise components",
                   "slug": "setting-up-delivery-promise-components",
                   "origin": "",
                   "type": "markdown",
@@ -20205,8 +20284,8 @@
                   "children": []
                 },
                 {
-                  "name": "VTEX OAuth provider: Standard access for AI agents and partner apps",
-                  "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents-and-partner-apps",
+                  "name": "VTEX OAuth provider: Standard access for AI agents",
+                  "slug": "2026-11-23-vtex-oauth-provider-standard-access-for-ai-agents",
                   "origin": "",
                   "type": "markdown",
                   "children": []
