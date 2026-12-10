@@ -8111,6 +8111,24 @@
                   "origin": "",
                   "endpoint": "/api/logistics/pvt/configuration/freights/-carrierId-/-postalcode-/values",
                   "children": []
+                },
+                {
+                  "name": "Get weight range configuration",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/always-respect-weight-range",
+                  "children": []
+                },
+                {
+                  "name": "Update weight range configuration",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "PUT",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/always-respect-weight-range",
+                  "children": []
                 }
               ]
             },
@@ -8605,6 +8623,24 @@
                   "method": "GET",
                   "origin": "",
                   "endpoint": "/api/logistics/pvt/configuration/pickuppoints/_search",
+                  "children": []
+                },
+                {
+                  "name": "Get pickup point search radius",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/pickup-points/radius",
+                  "children": []
+                },
+                {
+                  "name": "Update pickup point search radius",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "PUT",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/pickup-points/radius",
                   "children": []
                 }
               ]
