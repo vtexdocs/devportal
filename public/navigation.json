@@ -8111,6 +8111,24 @@
                   "origin": "",
                   "endpoint": "/api/logistics/pvt/configuration/freights/-carrierId-/-postalcode-/values",
                   "children": []
+                },
+                {
+                  "name": "Get weight range configuration",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/always-respect-weight-range",
+                  "children": []
+                },
+                {
+                  "name": "Update weight range configuration",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "PUT",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/always-respect-weight-range",
+                  "children": []
                 }
               ]
             },
@@ -8605,6 +8623,24 @@
                   "method": "GET",
                   "origin": "",
                   "endpoint": "/api/logistics/pvt/configuration/pickuppoints/_search",
+                  "children": []
+                },
+                {
+                  "name": "Get pickup point search radius",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/pickup-points/radius",
+                  "children": []
+                },
+                {
+                  "name": "Update pickup point search radius",
+                  "slug": "logistics-api",
+                  "type": "openapi",
+                  "method": "PUT",
+                  "origin": "",
+                  "endpoint": "/api/logistics/pvt/configuration/pickup-points/radius",
                   "children": []
                 }
               ]
@@ -20254,6 +20290,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "Logistics API: New endpoints for pickup point search radius and weight range settings",
+                  "slug": "2026-12-10-logistics-api-new-configuration-endpoints",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "FastStore Release Notes — Version 4.12.0",
                   "slug": "2026-12-08-faststore-release-notes-4-12-0",
