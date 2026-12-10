@@ -20255,6 +20255,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "Logistics API: New endpoints for pickup point search radius and weight range settings",
+                  "slug": "2026-12-10-logistics-api-new-configuration-endpoints",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "FastStore Release Notes — Version 4.12.0",
                   "slug": "2026-12-08-faststore-release-notes-4-12-0",
                   "origin": "",
