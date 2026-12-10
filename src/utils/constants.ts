@@ -551,4 +551,5 @@ export const openapiMappings: { [key: string]: string } = {
   'VTEX - User Rights API': 'user-rights-api',
   'VTEX - Authenticator API': 'authenticator-api',
   'VTEX - Release Status Log API': 'release-status-log-api',
+  'VTEX - VTEX IO Observability API': 'observability-api',
 }
