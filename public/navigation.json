@@ -20412,6 +20412,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "Logistics: Batch inventory updates are now available in open beta",
+                  "slug": "2026-12-11-batch-inventory-updates-now-available-in-open-beta",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Logistics API: New endpoints for pickup point search radius and weight range settings",
                   "slug": "2026-12-10-logistics-api-new-configuration-endpoints",
                   "origin": "",
