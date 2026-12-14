@@ -20457,6 +20457,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "VTEX Ads API: New to Brand report endpoints (Beta)",
+                  "slug": "2026-12-14-vtex-ads-api-new-to-brand-report-endpoints",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Logistics: Batch inventory updates are now available in open beta",
                   "slug": "2026-12-11-batch-inventory-updates-now-available-in-open-beta",
                   "origin": "",
