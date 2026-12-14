@@ -13231,6 +13231,51 @@
                   "origin": "",
                   "endpoint": "/ad/results/v2",
                   "children": []
+                },
+                {
+                  "name": "Get advertiser New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/advertiser",
+                  "children": []
+                },
+                {
+                  "name": "Get campaigns New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/campaigns",
+                  "children": []
+                },
+                {
+                  "name": "Get publishers New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/publishers",
+                  "children": []
+                },
+                {
+                  "name": "Get ads New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/ads",
+                  "children": []
+                },
+                {
+                  "name": "Get New to Brand daily history",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/history",
+                  "children": []
                 }
               ]
             },
