@@ -13231,6 +13231,51 @@
                   "origin": "",
                   "endpoint": "/ad/results/v2",
                   "children": []
+                },
+                {
+                  "name": "Get advertiser New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/advertiser",
+                  "children": []
+                },
+                {
+                  "name": "Get campaigns New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/campaigns",
+                  "children": []
+                },
+                {
+                  "name": "Get publishers New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/publishers",
+                  "children": []
+                },
+                {
+                  "name": "Get ads New to Brand report",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/ads",
+                  "children": []
+                },
+                {
+                  "name": "Get New to Brand daily history",
+                  "slug": "vtex-ads-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/report/ntb/history",
+                  "children": []
                 }
               ]
             },
@@ -20411,6 +20456,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "VTEX Ads API: New to Brand report endpoints (Beta)",
+                  "slug": "2026-12-14-vtex-ads-api-new-to-brand-report-endpoints",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "Logistics: Batch inventory updates are now available in open beta",
                   "slug": "2026-12-11-batch-inventory-updates-now-available-in-open-beta",
