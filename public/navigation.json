@@ -2049,6 +2049,21 @@
           ]
         },
         {
+          "name": "Billing",
+          "slug": "billing-category",
+          "origin": "",
+          "type": "category",
+          "children": [
+            {
+              "name": "Managing credit with the Billing API",
+              "slug": "managing-credit-with-the-billing-api",
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+          ]
+        },
+        {
           "name": "Orders",
           "slug": "orders-category",
           "origin": "",
@@ -3727,6 +3742,82 @@
                   "method": "DELETE",
                   "origin": "",
                   "endpoint": "/api/price-table-mapper/pvt/mapping/-audienceId-",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Billing API",
+          "slug": "billing-api",
+          "origin": "",
+          "type": "openapi",
+          "children": [
+            {
+              "name": "Credit wallet management",
+              "slug": "credit-wallet-management",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Get credit balance",
+                  "slug": "billing-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/billing/credits/current",
+                  "children": []
+                },
+                {
+                  "name": "Get yearly credit overview",
+                  "slug": "billing-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/billing/credits/overview",
+                  "children": []
+                },
+                {
+                  "name": "List monthly credit movements",
+                  "slug": "billing-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/billing/credits/statements/-year-/-month-",
+                  "children": []
+                },
+                {
+                  "name": "List transfer destinations",
+                  "slug": "billing-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/billing/credits/transfer-destinations",
+                  "children": []
+                },
+                {
+                  "name": "Transfer credit to another company",
+                  "slug": "billing-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/billing/credits/transfers",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Add-ons cost and consumption",
+              "slug": "add-ons-cost-and-consumption",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Get add-on usage, cost and coverage",
+                  "slug": "billing-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/billing/credits/add-ons/master-data",
                   "children": []
                 }
               ]
@@ -20456,6 +20547,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "Billing API: New endpoints to manage credit and monitor add-on costs",
+                  "slug": "2026-12-16-billing-api-new-endpoints-manage-credit-and-monitor-add-on-costs",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "VTEX Ads API: New to Brand report endpoints (Beta)",
                   "slug": "2026-12-14-vtex-ads-api-new-to-brand-report-endpoints",
