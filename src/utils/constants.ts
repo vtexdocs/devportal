@@ -470,6 +470,7 @@ export const codeSamples: CodeSamplesElement[] = [
 
 export const openapiMappings: { [key: string]: string } = {
   'VTEX - Antifraud Provider API': 'antifraud-provider-protocol',
+  'VTEX - Billing API': 'billing-api',
   'VTEX - Buying Policies API': 'buying-policies-api',
   'VTEX - Legacy CMS Portal API': 'legacy-cms-portal-api',
   'VTEX - Catalog API Seller Portal': 'catalog-api-seller-portal',
