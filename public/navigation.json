@@ -5480,6 +5480,15 @@
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language",
                       "children": []
+                    },
+                    {
+                      "name": "Delete product specification translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
+                      "children": []
                     }
                   ]
                 },
@@ -5655,15 +5664,6 @@
                       "method": "DELETE",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/specificationvalue/-valueId-/language/-locale-",
-                      "children": []
-                    },
-                    {
-                      "name": "Delete product specification translation by product ID",
-                      "slug": "catalog-api",
-                      "type": "openapi",
-                      "method": "DELETE",
-                      "origin": "",
-                      "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
                       "children": []
                     }
                   ]
