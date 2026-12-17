@@ -478,6 +478,7 @@ export const openapiMappings: { [key: string]: string } = {
   'VTEX - Checkout API': 'checkout-api',
   'VTEX - Checkout Custom Card Payment API': 'checkout-custom-card-payment-api',
   'VTEX - Checkout Configuration API': 'checkout-configuration-api',
+  'VTEX - Control Plane API': 'control-plane-api',
   'VTEX - Customer Credit API': 'customer-credit-api',
   'VTEX - Delivery Promise Notification API':
     'delivery-promise-notification-api',
