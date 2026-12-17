@@ -6917,6 +6917,380 @@
           ]
         },
         {
+          "name": "Control Plane API",
+          "slug": "control-plane-api",
+          "origin": "",
+          "type": "openapi",
+          "children": [
+            {
+              "name": "Branch",
+              "slug": "control-plane-api-branch",
+              "type": "category",
+              "children": [
+                {
+                  "name": "List account branches",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/branches",
+                  "children": []
+                },
+                {
+                  "name": "List store branches",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches",
+                  "children": []
+                },
+                {
+                  "name": "Create branch",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches",
+                  "children": []
+                },
+                {
+                  "name": "Undo entry change on main",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "DELETE",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/main/entries/-entryId-/undo",
+                  "children": []
+                },
+                {
+                  "name": "Get branch",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-",
+                  "children": []
+                },
+                {
+                  "name": "Update branch",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "PUT",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-",
+                  "children": []
+                },
+                {
+                  "name": "Delete branch",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "DELETE",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-",
+                  "children": []
+                },
+                {
+                  "name": "Mark entry for deletion",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/entries/-entryId-/delete-on-merge",
+                  "children": []
+                },
+                {
+                  "name": "Undo entry changes",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "DELETE",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/entries/-entryId-/undo",
+                  "children": []
+                },
+                {
+                  "name": "Validate branch",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/validate",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Cherry pick",
+              "slug": "control-plane-api-cherry-pick",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Cherry-pick commit",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/cherry-pick",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Commit",
+              "slug": "control-plane-api-commit",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Commit entry to main",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/main/commits",
+                  "children": []
+                },
+                {
+                  "name": "List branch commits",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/commits",
+                  "children": []
+                },
+                {
+                  "name": "Create branch commit",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/commits",
+                  "children": []
+                },
+                {
+                  "name": "Get commit",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/commits/-commitId-",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Entry",
+              "slug": "control-plane-api-entry",
+              "type": "category",
+              "children": [
+                {
+                  "name": "List branch entries across stores",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/branches/-branchId-/entries",
+                  "children": []
+                },
+                {
+                  "name": "List account entries",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/entries",
+                  "children": []
+                },
+                {
+                  "name": "List branch changes",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/branches/-branchId-/entries",
+                  "children": []
+                },
+                {
+                  "name": "Delete entry",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "DELETE",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/entries/-entryId-",
+                  "children": []
+                },
+                {
+                  "name": "Duplicate entry",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/entries/-entryId-/duplicate",
+                  "children": []
+                },
+                {
+                  "name": "Rename entry",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "PUT",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/entries/-entryId-/rename",
+                  "children": []
+                },
+                {
+                  "name": "Validate entry reference",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/references/validate",
+                  "children": []
+                },
+                {
+                  "name": "List store content types",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/stores/content-types",
+                  "children": []
+                },
+                {
+                  "name": "Get entry",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/-contentType-/entries/-entryId-",
+                  "children": []
+                },
+                {
+                  "name": "List entry history",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/-contentType-/entries/-entryId-/history",
+                  "children": []
+                },
+                {
+                  "name": "Get latest entry version",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/-contentType-/entries/-entryId-/last-version",
+                  "children": []
+                },
+                {
+                  "name": "List entry references",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/-contentType-/entries/-entryId-/referenced-by",
+                  "children": []
+                },
+                {
+                  "name": "List entry versions",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/-contentType-/entries/-entryId-/versions",
+                  "children": []
+                },
+                {
+                  "name": "Get entry version",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/-contentType-/entries/-entryId-/versions/-versionId-",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Merge",
+              "slug": "control-plane-api-merge",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Merge branch",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/merges",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Store",
+              "slug": "control-plane-api-store",
+              "type": "category",
+              "children": [
+                {
+                  "name": "List stores",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/stores",
+                  "children": []
+                },
+                {
+                  "name": "Get store",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/stores/-storeId-",
+                  "children": []
+                },
+                {
+                  "name": "Update store",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "PATCH",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/stores/-storeId-",
+                  "children": []
+                },
+                {
+                  "name": "Create store locale",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/stores/-storeId-/locales",
+                  "children": []
+                },
+                {
+                  "name": "Update store locale",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "PATCH",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/stores/-storeId-/locales/-localeId-",
+                  "children": []
+                },
+                {
+                  "name": "Get store locale configuration",
+                  "slug": "control-plane-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/api/content-platform/manage/-an-/-storeId-/locales/config",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "Customer Credit API",
           "slug": "customer-credit-api",
           "origin": "",
