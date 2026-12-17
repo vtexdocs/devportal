@@ -5450,6 +5450,15 @@
                   "children": []
                 },
                 {
+                  "name": "Delete product translation by product ID",
+                  "slug": "catalog-api",
+                  "type": "openapi",
+                  "method": "DELETE",
+                  "origin": "",
+                  "endpoint": "/api/catalog/pvt/product/-productId-/language/-locale-",
+                  "children": []
+                },
+                {
                   "name": "Get product specification translation by product ID",
                   "slug": "catalog-api",
                   "type": "openapi",
@@ -5465,6 +5474,15 @@
                   "method": "PUT",
                   "origin": "",
                   "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language",
+                  "children": []
+                },
+                {
+                  "name": "Delete product specification translation by product ID",
+                  "slug": "catalog-api",
+                  "type": "openapi",
+                  "method": "DELETE",
+                  "origin": "",
+                  "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
                   "children": []
                 },
                 {
@@ -5491,6 +5509,15 @@
                       "children": []
                     },
                     {
+                      "name": "Delete SKU translation by SKU ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/stockkeepingunit/-skuId-/language/-locale-",
+                      "children": []
+                    },
+                    {
                       "name": "Get SKU attribute translation by SKU ID",
                       "slug": "catalog-api",
                       "type": "openapi",
@@ -5509,6 +5536,15 @@
                       "children": []
                     },
                     {
+                      "name": "Delete SKU attribute translation by SKU ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/stockkeepingunit/-skuId-/attribute/-skuAttributeId-/language/-locale-",
+                      "children": []
+                    },
+                    {
                       "name": "Get SKU file translation by SKU ID",
                       "slug": "catalog-api",
                       "type": "openapi",
@@ -5524,6 +5560,15 @@
                       "method": "PUT",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/stockkeepingunit/-skuId-/file/-skuFileId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete SKU file translation by SKU ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/stockkeepingunit/-skuId-/file/-skuFileId-/language/-locale-",
                       "children": []
                     }
                   ]
@@ -5552,6 +5597,15 @@
                       "children": []
                     },
                     {
+                      "name": "Delete specification group translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/specificationgroup/-specificationGroupId-/language/-locale-",
+                      "children": []
+                    },
+                    {
                       "name": "Get specification translation",
                       "slug": "catalog-api",
                       "type": "openapi",
@@ -5570,6 +5624,15 @@
                       "children": []
                     },
                     {
+                      "name": "Delete specification translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/specification/-specificationId-/language/-locale-",
+                      "children": []
+                    },
+                    {
                       "name": "Get specification value translation",
                       "slug": "catalog-api",
                       "type": "openapi",
@@ -5585,6 +5648,15 @@
                       "method": "PUT",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/specificationvalue/-valueId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete specification value translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/specificationvalue/-valueId-/language/-locale-",
                       "children": []
                     }
                   ]
@@ -5611,6 +5683,15 @@
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/category/-categoryId-/language",
                       "children": []
+                    },
+                    {
+                      "name": "Delete category translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/category/-categoryId-/language/-locale-",
+                      "children": []
                     }
                   ]
                 },
@@ -5635,6 +5716,15 @@
                       "method": "PUT",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/brand/-brandId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete brand translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/brand/-brandId-/language/-locale-",
                       "children": []
                     }
                   ]
@@ -5663,6 +5753,15 @@
                       "children": []
                     },
                     {
+                      "name": "Delete attachment translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/attachment/-attachmentId-/language/-locale-",
+                      "children": []
+                    },
+                    {
                       "name": "Get SKU service type translation",
                       "slug": "catalog-api",
                       "type": "openapi",
@@ -5678,6 +5777,15 @@
                       "method": "PUT",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/skuservicetype/-skuServiceTypeId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete SKU service type translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/skuservicetype/-skuServiceTypeId-/language/-locale-",
                       "children": []
                     },
                     {
@@ -5699,6 +5807,15 @@
                       "children": []
                     },
                     {
+                      "name": "Delete SKU service translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/skuservice/-skuserviceId-/language/-locale-",
+                      "children": []
+                    },
+                    {
                       "name": "Get SKU service value translation",
                       "slug": "catalog-api",
                       "type": "openapi",
@@ -5714,6 +5831,15 @@
                       "method": "PUT",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/skuservicevalue/-skuServiceValueId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete SKU service value translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/skuservicevalue/-skuServiceValueId-/language/-locale-",
                       "children": []
                     }
                   ]
@@ -5739,6 +5865,15 @@
                       "method": "PUT",
                       "origin": "",
                       "endpoint": "/api/catalog/pvt/collection/-collectionId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete collection translation",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/collection/-collectionId-/language/-locale-",
                       "children": []
                     }
                   ]
