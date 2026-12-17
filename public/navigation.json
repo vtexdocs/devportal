@@ -5432,58 +5432,65 @@
               "type": "category",
               "children": [
                 {
-                  "name": "Get product translation by product ID",
-                  "slug": "catalog-api",
-                  "type": "openapi",
-                  "method": "GET",
-                  "origin": "",
-                  "endpoint": "/api/catalog/pvt/product/-productId-/language/-locale-",
-                  "children": []
-                },
-                {
-                  "name": "Create or update product translation by product ID",
-                  "slug": "catalog-api",
-                  "type": "openapi",
-                  "method": "PUT",
-                  "origin": "",
-                  "endpoint": "/api/catalog/pvt/product/-productId-/language",
-                  "children": []
-                },
-                {
-                  "name": "Delete product translation by product ID",
-                  "slug": "catalog-api",
-                  "type": "openapi",
-                  "method": "DELETE",
-                  "origin": "",
-                  "endpoint": "/api/catalog/pvt/product/-productId-/language/-locale-",
-                  "children": []
-                },
-                {
-                  "name": "Get product specification translation by product ID",
-                  "slug": "catalog-api",
-                  "type": "openapi",
-                  "method": "GET",
-                  "origin": "",
-                  "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
-                  "children": []
-                },
-                {
-                  "name": "Create or update product specification translation by product ID",
-                  "slug": "catalog-api",
-                  "type": "openapi",
-                  "method": "PUT",
-                  "origin": "",
-                  "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language",
-                  "children": []
-                },
-                {
-                  "name": "Delete product specification translation by product ID",
-                  "slug": "catalog-api",
-                  "type": "openapi",
-                  "method": "DELETE",
-                  "origin": "",
-                  "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
-                  "children": []
+                  "name": "Multi-language product",
+                  "slug": "catalog-api-multi-language-product",
+                  "type": "category",
+                  "children": [
+                    {
+                      "name": "Get product translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "GET",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/product/-productId-/language/-locale-",
+                      "children": []
+                    },
+                    {
+                      "name": "Create or update product translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "PUT",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/product/-productId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete product translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/product/-productId-/language/-locale-",
+                      "children": []
+                    },
+                    {
+                      "name": "Get product specification translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "GET",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
+                      "children": []
+                    },
+                    {
+                      "name": "Create or update product specification translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "PUT",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language",
+                      "children": []
+                    },
+                    {
+                      "name": "Delete product specification translation by product ID",
+                      "slug": "catalog-api",
+                      "type": "openapi",
+                      "method": "DELETE",
+                      "origin": "",
+                      "endpoint": "/api/catalog/pvt/products/-productId-/specification/-specificationId-/language/-locale-",
+                      "children": []
+                    }
+                  ]
                 },
                 {
                   "name": "Multi-language SKU",
