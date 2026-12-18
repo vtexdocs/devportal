@@ -1016,6 +1016,13 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
+                },
+                {
+                  "name": "Migrating CSS and JavaScript customizations to the new payment template model",
+                  "slug": "migrating-customizations-to-the-new-payment-template-model",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
                 }
               ]
             },
@@ -21077,6 +21084,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "Checkout: Change in payment templates may impact CSS and JavaScript customizations",
+                  "slug": "2026-12-18-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "Billing API: New endpoints to manage credit and monitor add-on costs",
                   "slug": "2026-12-16-billing-api-new-endpoints-manage-credit-and-monitor-add-on-costs",
