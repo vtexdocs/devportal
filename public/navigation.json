@@ -7073,7 +7073,7 @@
           ]
         },
         {
-          "name": "Control Plane API",
+          "name": "CMS Control Plane API",
           "slug": "control-plane-api",
           "origin": "",
           "type": "openapi",
