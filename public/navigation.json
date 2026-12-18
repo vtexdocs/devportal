@@ -1487,6 +1487,13 @@
                   "children": []
                 },
                 {
+                  "name": "Supported fields and widgets in the CMS",
+                  "slug": "supported-fields-and-widgets-in-the-cms",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Using GraphQL API for querying CMS content",
                   "slug": "using-graphql-api-for-querying-cms-content",
                   "origin": "",
