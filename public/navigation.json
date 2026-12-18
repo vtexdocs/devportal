@@ -1525,6 +1525,13 @@
               ]
             },
             {
+              "name": "Reusing content with references",
+              "slug": "cms-content-referencing",
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+            {
               "name": "Understanding components and sections",
               "slug": "understanding-components-and-sections",
               "origin": "",
