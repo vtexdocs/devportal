@@ -11887,6 +11887,64 @@
           ]
         },
         {
+          "name": "Pick and Pack Headless Shipment API",
+          "slug": "pick-and-pack-headless-shipment-api",
+          "origin": "",
+          "type": "openapi",
+          "children": [
+            {
+              "name": "Shipments",
+              "slug": "pick-and-pack-headless-shipment-api-shipments",
+              "type": "category",
+              "children": [
+                {
+                  "name": "Create delivery or pickup",
+                  "slug": "pick-and-pack-headless-shipment-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/shipments",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Carriers",
+              "slug": "pick-and-pack-headless-shipment-api-carriers",
+              "type": "category",
+              "children": [
+                {
+                  "name": "List carriers",
+                  "slug": "pick-and-pack-headless-shipment-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/carriers",
+                  "children": []
+                },
+                {
+                  "name": "Get carrier",
+                  "slug": "pick-and-pack-headless-shipment-api",
+                  "type": "openapi",
+                  "method": "GET",
+                  "origin": "",
+                  "endpoint": "/carriers/-carrierId-",
+                  "children": []
+                },
+                {
+                  "name": "Quote carrier for order",
+                  "slug": "pick-and-pack-headless-shipment-api",
+                  "type": "openapi",
+                  "method": "POST",
+                  "origin": "",
+                  "endpoint": "/carriers/-carrierId-/rates",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "Pick and Pack Last Mile Protocol API",
           "slug": "pick-and-pack-protocol-api",
           "origin": "",
