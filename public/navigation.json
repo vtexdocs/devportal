@@ -21092,6 +21092,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "FastStore Release Notes — Version 4.12.2",
+                  "slug": "2026-12-21-faststore-release-notes-4-12-2",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Checkout: Change in payment templates may impact CSS and JavaScript customizations",
                   "slug": "2026-12-18-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations",
                   "origin": "",
