@@ -21171,6 +21171,13 @@
                   "children": []
                 },
                 {
+                  "name": "Orders API: Changes to seller-specific fields in marketplace order responses",
+                  "slug": "2026-12-18-orders-api-marketplace-order-fields-changing",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "Billing API: New endpoints to manage credit and monitor add-on costs",
                   "slug": "2026-12-16-billing-api-new-endpoints-manage-credit-and-monitor-add-on-costs",
                   "origin": "",
