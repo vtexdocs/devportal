@@ -11736,22 +11736,6 @@
               ]
             },
             {
-              "name": "Transaction Flow",
-              "slug": "payments-gateway-api-transaction-flow",
-              "type": "category",
-              "children": [
-                {
-                  "name": "Settle the transaction",
-                  "slug": "payments-gateway-api",
-                  "type": "openapi",
-                  "method": "POST",
-                  "origin": "",
-                  "endpoint": "/api/pvt/transactions/-transactionId-/settlement-request",
-                  "children": []
-                }
-              ]
-            },
-            {
               "name": "Payment Notification",
               "slug": "payments-gateway-api-payment-notification",
               "type": "category",
@@ -21156,6 +21140,13 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": "Payments Gateway API: Cancellation, refund, and settlement routes deprecated",
+                  "slug": "2026-12-23-payments-gateway-api-cancellation-refund-and-settlement-routes-deprecated",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": "FastStore Release Notes — Version 4.12.2",
                   "slug": "2026-12-21-faststore-release-notes-4-12-2",
