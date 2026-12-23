@@ -7544,12 +7544,12 @@
                   "children": []
                 },
                 {
-                  "name": "Create or update settlement",
+                  "name": "Create or update ",
                   "slug": "customer-credit-api",
                   "type": "openapi",
                   "method": "PUT",
                   "origin": "",
-                  "endpoint": "/api/creditcontrol/accounts/-creditAccountId-/transactions/-transactionId-/settlement",
+                  "endpoint": "/api/creditcontrol/accounts/-creditAccountId-/transactions/-transactionId-/",
                   "children": []
                 },
                 {
@@ -7607,7 +7607,7 @@
                   "children": []
                 },
                 {
-                  "name": "Partially or totally refund a settlement",
+                  "name": "Partially or totally refund a ",
                   "slug": "customer-credit-api",
                   "type": "openapi",
                   "method": "POST",
@@ -7919,16 +7919,16 @@
                   "type": "openapi",
                   "method": "POST",
                   "origin": "",
-                  "endpoint": "/giftcards/-giftCardId-/transactions/-transactionId-/settlements",
+                  "endpoint": "/giftcards/-giftCardId-/transactions/-transactionId-/s",
                   "children": []
                 },
                 {
-                  "name": "List All GiftCard Transactions Settlements",
+                  "name": "List All GiftCard Transactions s",
                   "slug": "giftcard-api",
                   "type": "openapi",
                   "method": "GET",
                   "origin": "",
-                  "endpoint": "/giftcards/-giftCardId-/transactions/-transactionId-/settlements",
+                  "endpoint": "/giftcards/-giftCardId-/transactions/-transactionId-/s",
                   "children": []
                 }
               ]
@@ -8040,16 +8040,16 @@
                   "type": "openapi",
                   "method": "POST",
                   "origin": "",
-                  "endpoint": "/giftcards/-giftCardId-/transactions/-tId-/settlements",
+                  "endpoint": "/giftcards/-giftCardId-/transactions/-tId-/s",
                   "children": []
                 },
                 {
-                  "name": "List All GiftCard Transactions Settlements",
+                  "name": "List All GiftCard Transactions s",
                   "slug": "giftcard-provider-protocol",
                   "type": "openapi",
                   "method": "GET",
                   "origin": "",
-                  "endpoint": "/giftcards/-giftCardId-/transactions/-tId-/settlements",
+                  "endpoint": "/giftcards/-giftCardId-/transactions/-tId-/s",
                   "children": []
                 }
               ]
@@ -8204,16 +8204,16 @@
                   "type": "openapi",
                   "method": "POST",
                   "origin": "",
-                  "endpoint": "/api/giftcardproviders/-giftCardProviderId-/giftcards/-giftCardId-/transactions/-tId-/settlements",
+                  "endpoint": "/api/giftcardproviders/-giftCardProviderId-/giftcards/-giftCardId-/transactions/-tId-/s",
                   "children": []
                 },
                 {
-                  "name": "List All GiftCard Transactions Settlements",
+                  "name": "List All GiftCard Transactions s",
                   "slug": "giftcard-hub-api",
                   "type": "openapi",
                   "method": "GET",
                   "origin": "",
-                  "endpoint": "/api/giftcardproviders/-giftCardProviderId-/giftcards/-giftCardId-/transactions/-tId-/settlements",
+                  "endpoint": "/api/giftcardproviders/-giftCardProviderId-/giftcards/-giftCardId-/transactions/-tId-/s",
                   "children": []
                 }
               ]
@@ -11469,7 +11469,7 @@
                   "type": "openapi",
                   "method": "POST",
                   "origin": "",
-                  "endpoint": "/payments/-paymentId-/settlements",
+                  "endpoint": "/payments/-paymentId-/s",
                   "children": []
                 },
                 {
@@ -11731,22 +11731,6 @@
                   "method": "GET",
                   "origin": "",
                   "endpoint": "/api/pvt/transactions/-transactionId-/settlements",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": "Transaction Flow",
-              "slug": "payments-gateway-api-transaction-flow",
-              "type": "category",
-              "children": [
-                {
-                  "name": "Settle the transaction",
-                  "slug": "payments-gateway-api",
-                  "type": "openapi",
-                  "method": "POST",
-                  "origin": "",
-                  "endpoint": "/api/pvt/transactions/-transactionId-/settlement-request",
                   "children": []
                 }
               ]
@@ -21157,6 +21141,13 @@
               "type": "category",
               "children": [
                 {
+                  "name": "Payments Gateway API: Cancellation, refund, and settlement routes deprecated",
+                  "slug": "2026-12-23-payments-gateway-api-cancellation-refund-and-settlement-routes-deprecated",
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
                   "name": "FastStore Release Notes — Version 4.12.2",
                   "slug": "2026-12-21-faststore-release-notes-4-12-2",
                   "origin": "",
@@ -23134,8 +23125,8 @@
               "type": "category",
               "children": [
                 {
-                  "name": "Replace Capture term for Settlement in the Payment Provider Protocol documentation",
-                  "slug": "replace-capture-term-for-settlement-in-the-payment-provider-protocol",
+                  "name": "Replace Capture term for  in the Payment Provider Protocol documentation",
+                  "slug": "replace-capture-term-for--in-the-payment-provider-protocol",
                   "origin": "",
                   "type": "markdown",
                   "children": []
